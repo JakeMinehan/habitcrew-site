@@ -1,10 +1,14 @@
 {%- comment -%}
-  Shown at the top of every post, so the "HabitCrew is our app" disclosure
-  can't be forgotten. Posts should still say it in their own words too.
+  The "HabitCrew is our app" note. Comparison and alternatives posts place it
+  with {% raw %}{% include disclosure.html %}{% endraw %} just above their HabitCrew section;
+  if a post doesn't, the layout adds it above the sources, so it can't be
+  forgotten. Posts must still say it in their own words near the top (see
+  content/STYLE_GUIDE.md). Keep the "note disclosure" class: the layout looks
+  for it.
 {%- endcomment -%}
-<p class="note"><span class="mi" aria-hidden="true">info</span><span>
+<p class="note disclosure"><span class="mi" aria-hidden="true">info</span><span>
 {%- if page.competitors and page.competitors.size > 0 -%}
-<strong>HabitCrew is our app</strong>, so we're not neutral. We've tried to be fair: every detail about other apps was checked on their App Store listing or website (sources and dates are at the end), and we've included what each one does well. Apps change often, so check anything that matters to you before you decide.
+<strong>HabitCrew is our app</strong>, so we're not neutral. We've tried to be fair: every detail about other apps was checked on their App Store listing or website (sources and dates are listed below), and we've included what each one does well. Apps change often, so check anything that matters to you before you decide.
 {%- else -%}
 <strong>HabitCrew is our app</strong>, and we mention it in this guide.
 {%- endif -%}

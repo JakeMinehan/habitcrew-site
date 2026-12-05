@@ -78,6 +78,14 @@ TODO
   | Best for          | ...       | ...       |
 {% endcomment %}
 
+{% comment %}
+  Comparison and alternatives posts: keep the line below and move it to just
+  above the HabitCrew section, with a blank line above and below. Guides:
+  delete it, and the layout shows the note above the sources instead.
+{% endcomment %}
+
+{% include disclosure.html %}
+
 ## TODO: next section heading
 
 TODO

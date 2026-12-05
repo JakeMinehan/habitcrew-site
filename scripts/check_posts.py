@@ -336,6 +336,11 @@ def check_post(path, all_slugs, competitors, today):
             warnings.append("unexpected Liquid tag `%s` in the body" % tag)
     if len(re.findall(r"include\s+app-cta\.html", body)) > 1:
         errors.append("more than one mid-post download block (app-cta.html)")
+    disclosures = len(re.findall(r"include\s+disclosure\.html", body))
+    if disclosures > 1:
+        errors.append("the disclosure note (disclosure.html) is included more than once")
+    elif disclosures == 0 and post_type in ("comparison", "alternatives"):
+        warnings.append("put {% include disclosure.html %} just above the HabitCrew section")
 
     return errors, warnings
 

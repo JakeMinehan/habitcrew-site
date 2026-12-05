@@ -28,11 +28,14 @@ layout: base
 <main class="frame">
   <article class="sec">
     <div class="prose">
-      {% include disclosure.html %}
-
       {{ content }}
 
       {% include post-faq.html %}
+      {%- comment -%}
+        Comparison and alternatives posts place the disclosure note themselves,
+        just above their HabitCrew section. Any post that doesn't gets it here.
+      {%- endcomment -%}
+      {% unless content contains 'class="note disclosure"' %}{% include disclosure.html %}{% endunless %}
       {% include post-sources.html %}
       {% include app-cta.html %}
     </div>

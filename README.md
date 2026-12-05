@@ -11,7 +11,8 @@ The HabitCrew marketing site, served by GitHub Pages from `main`.
 |---|---|
 | `_blog/<slug>.md` | One post: Markdown with front matter. Served at `/blog/<slug>/`. |
 | `blog/index.html` | The blog index at `/blog/`, newest first. Hidden from search engines until the first post is live. |
-| `_layouts/post.html` | The post page: header with dates, disclosure note, body, FAQ, sources, download block, related posts. |
+| `_layouts/post.html` | The post page: header with dates, body, FAQ, sources, download block, related posts. Adds the disclosure note above the sources if the post hasn't placed it. |
+| `_includes/disclosure.html` | The "HabitCrew is our app" note. Comparison and alternatives posts place it above their HabitCrew section with `{% include disclosure.html %}`. |
 | `_layouts/base.html` | Shared page shell: head tags, nav, footer. |
 | `_includes/seo.html` | Title, description, canonical, Open Graph and Twitter tags, JSON-LD (Article, BreadcrumbList, FAQPage, ItemList). |
 | `_includes/app-cta.html` | The App Store / Google Play download block. Add one mid-post with `{% include app-cta.html %}`. |

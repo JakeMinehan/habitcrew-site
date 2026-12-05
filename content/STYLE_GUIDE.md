@@ -17,7 +17,7 @@ People looking for a way to stick to habits with other people: mates training to
 
 ## Honesty rules
 
-1. **Disclose that HabitCrew is our app.** The layout adds a note at the top of every post. Also say it in your own words the first time HabitCrew comes up in a comparison or list, for example "HabitCrew is our app, so take our view of it with that in mind."
+1. **Disclose that HabitCrew is our app.** Every post shows a "HabitCrew is our app" note. In comparison and alternatives posts, place it yourself just above the HabitCrew section (see "Disclosure box" under Formatting); in other posts the layout puts it near the end, above the sources. Because the note isn't at the top, the post must also say it in your own words near the start, the first time HabitCrew comes up in a comparison or list, for example "HabitCrew is our app, so take our view of it with that in mind."
 2. **Be fair and accurate about competitors.** For every app you cover, include at least one real thing it does well, and say plainly who it suits better than HabitCrew. If another app is the better pick for some readers, say so.
 3. **Never invent anything.** No made-up features, prices, ratings, review counts, download numbers, user numbers, release dates or company details. If you can't verify it, leave it out.
 4. **Check every competitor fact at write time** on the competitor's own App Store page, Google Play page or official website. Memory, older blog posts, review sites and AI summaries are not sources. Record each fact in COMPETITORS.md with the source URL and the date you checked it, and list every source page in the post's `sources` front matter.
@@ -43,6 +43,7 @@ People looking for a way to stick to habits with other people: mates training to
 
 - Markdown. `##` for sections, `###` for sub-sections, lists for steps and options, tables for side-by-side comparisons.
 - **Quick answer box:** start a paragraph with `>` to make a highlighted box, for example `> **Quick answer:** ...`. Use one near the top of comparison and alternatives posts.
+- **Disclosure box:** in comparison and alternatives posts, put `{% include disclosure.html %}` on its own line just above the `## HabitCrew` section (or the first section that's about HabitCrew), with a blank line above and below. Only once per post. Leave it out of guides; the layout adds it above the sources.
 - **Download block:** one is added automatically at the end. You may add one more mid-post with `{% include app-cta.html %}` on its own line, with a blank line above and below. Never more than one mid-post.
 - **FAQ:** don't write an FAQ section in the body. Put questions in the `faq` front matter: the layout shows them and adds FAQPage structured data from the same list.
 - **"Best X" lists:** put each app in `list_items`, in the same order as the body, so the ItemList structured data matches what readers see.
