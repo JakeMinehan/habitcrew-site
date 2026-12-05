@@ -1,0 +1,16 @@
+<nav class="nav" aria-label="Main">
+  <a class="logo" href="/" aria-label="HabitCrew home">
+    <img src="/assets/app-icon.png" alt="" width="40" height="40">
+    <span class="wordmark">habitcrew<i>.</i></span>
+  </a>
+  <div class="nav-links">
+    <a href="/#crew">Group habits</a>
+    <a href="/#how">How it works</a>
+    <a href="/#features">Features</a>
+    <a href="/blog/"{% if page.url == "/blog/" %} aria-current="page"{% elsif page.collection == "blog" %} aria-current="true"{% endif %}>Blog</a>
+    <a href="/faq/">FAQ</a>
+  </div>
+  <div class="nav-cta">
+    {% include store-buttons.html %}
+  </div>
+</nav>

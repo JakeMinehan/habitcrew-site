@@ -1,0 +1,42 @@
+---
+layout: base
+---
+{%- comment -%}
+  One blog post. The post's Markdown body goes in the middle; everything else
+  here comes from its front matter (see content/POST_TEMPLATE.md).
+{%- endcomment -%}
+{%- assign updated = page.updated | default: page.date -%}
+{%- assign words = content | strip_html | number_of_words -%}
+{%- assign minutes = words | plus: 110 | divided_by: 220 | at_least: 1 -%}
+<header class="page-hero">
+  <div class="page-hero-inner">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/blog/">Blog</a>
+      <span class="mi" aria-hidden="true">chevron_right</span>
+      <span>{{ page.post_type | default: "guide" | capitalize }}</span>
+    </nav>
+    <h1>{{ page.title | escape }}</h1>
+    <p class="lead">{{ page.description | escape }}</p>
+    <ul class="post-meta">
+      <li><span class="mi" aria-hidden="true">calendar_today</span>Published <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%-d %B %Y" }}</time></li>
+      <li><span class="mi" aria-hidden="true">update</span><strong>Last updated: <time datetime="{{ updated | date: '%Y-%m-%d' }}">{{ updated | date: "%-d %B %Y" }}</time></strong></li>
+      <li><span class="mi" aria-hidden="true">schedule</span>{{ minutes }} min read</li>
+    </ul>
+  </div>
+</header>
+
+<main class="frame">
+  <article class="sec">
+    <div class="prose">
+      {% include disclosure.html %}
+
+      {{ content }}
+
+      {% include post-faq.html %}
+      {% include post-sources.html %}
+      {% include app-cta.html %}
+    </div>
+  </article>
+
+  {% include related-posts.html %}
+</main>

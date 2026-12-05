@@ -1,0 +1,41 @@
+---
+layout: base
+title: Blog
+seo_title: HabitCrew Blog — habit tracker comparisons and guides
+description: Honest comparisons of habit tracker apps, and practical guides to building habits with friends, from the team behind HabitCrew.
+# Hidden from search engines until the first post is live.
+noindex_if_empty: true
+---
+{%- assign posts = site.blog | where_exp: "p", "p.date <= site.time" | sort: "date" | reverse -%}
+<header class="page-hero">
+  <div class="page-hero-inner">
+    <span class="tag"><span class="mi" aria-hidden="true">menu_book</span>Blog</span>
+    <h1>Guides &amp; <span class="hl-dark">comparisons</span></h1>
+    <p class="lead">Honest comparisons of habit tracker apps, and practical guides to building habits with friends.</p>
+  </div>
+</header>
+
+<main class="frame">
+  <section class="sec">
+    <div class="narrow">
+      {%- if posts.size > 0 %}
+      <div class="post-list">
+        {%- for post in posts %}
+        {% include post-card.html post=post heading="h2" %}
+        {%- endfor %}
+      </div>
+      {%- else %}
+      <div class="empty">
+        <b>The first posts are on their way.</b>
+        Check back soon, or read the <a href="/faq/" style="color:var(--green-ink)">FAQ</a> in the meantime.
+      </div>
+      {%- endif %}
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:0">
+    <div class="narrow">
+      {% include app-cta.html %}
+    </div>
+  </section>
+</main>

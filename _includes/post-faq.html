@@ -1,0 +1,15 @@
+{%- comment -%}
+  The FAQ section, built from the post's `faq:` front matter. _includes/seo.html
+  builds the FAQPage structured data from the same list, so the two always match.
+{%- endcomment -%}
+{%- if page.faq and page.faq.size > 0 -%}
+<h2 id="faq">Frequently asked questions</h2>
+<div class="faq">
+  {%- for item in page.faq %}
+  <details>
+    <summary>{{ item.q | strip | escape }}<span class="pm" aria-hidden="true"><span class="mi">add</span></span></summary>
+    <div class="ans">{{ item.a | markdownify }}</div>
+  </details>
+  {%- endfor %}
+</div>
+{%- endif -%}

@@ -1,0 +1,16 @@
+{%- comment -%}
+  A post's card on the blog index and in "Keep reading".
+  Parameters: post (required), heading (h2 or h3, default h3).
+{%- endcomment -%}
+{%- assign card = include.post -%}
+{%- assign card_heading = include.heading | default: "h3" -%}
+{%- assign card_updated = card.updated | default: card.date -%}
+<a class="post-card" href="{{ card.url }}">
+  <span class="post-card-type">{{ card.post_type | default: "guide" | capitalize }}</span>
+  <{{ card_heading }} class="post-card-title">{{ card.title | escape }}</{{ card_heading }}>
+  <p>{{ card.description | escape }}</p>
+  <span class="post-card-dates">
+    <span>Published <time datetime="{{ card.date | date: '%Y-%m-%d' }}">{{ card.date | date: "%-d %b %Y" }}</time></span>
+    <span>Last updated <time datetime="{{ card_updated | date: '%Y-%m-%d' }}">{{ card_updated | date: "%-d %b %Y" }}</time></span>
+  </span>
+</a>

@@ -1,0 +1,12 @@
+{%- comment -%}
+  Every page the post's facts about other apps came from, with the date it was
+  checked. Built from the post's `sources:` front matter.
+{%- endcomment -%}
+{%- if page.sources and page.sources.size > 0 -%}
+<h2 id="sources">Sources</h2>
+<ul class="sources">
+  {%- for source in page.sources %}
+  <li><a href="{{ source.url | strip }}" target="_blank" rel="nofollow noopener">{{ source.title | strip | escape }}</a>{% if source.checked %}, checked {{ source.checked | date: "%-d %B %Y" }}{% endif %}</li>
+  {%- endfor %}
+</ul>
+{%- endif -%}

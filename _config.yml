@@ -1,0 +1,50 @@
+# Jekyll settings for habitcrew.co.
+#
+# GitHub Pages builds this site with Jekyll on every push to main. The hand-written
+# pages (index.html, faq/, support/, privacy/, terms/, get/, old/) have no front
+# matter, so Jekyll copies them through untouched. Only the blog, sitemap.xml and
+# llms.txt use Jekyll features.
+
+title: HabitCrew
+url: https://habitcrew.co
+baseurl: ""
+lang: en-AU
+# Post dates are read in this time zone. A post dated in the future stays hidden
+# until that date (preview it locally with --future).
+timezone: Australia/Sydney
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+# Blog posts live in _blog/<slug>.md and are served at /blog/<slug>/.
+collections:
+  blog:
+    output: true
+    permalink: /blog/:slug/
+
+defaults:
+  - scope:
+      path: ""
+      type: blog
+    values:
+      layout: post
+
+# Used by the blog's SEO tags and download blocks.
+app_store_url: https://apps.apple.com/au/app/habit-tracker-habitcrew/id6787154922
+app_store_id: "6787154922"
+play_store_url: https://play.google.com/store/apps/details?id=co.habitcrew.app
+default_share_image: /assets/share-icon.png?v=2
+
+# Kept out of the published site. Setting this list replaces Jekyll's defaults,
+# so the usual Ruby and Node folders are listed again here. No trailing slashes:
+# Jekyll 3 (which GitHub Pages runs) ignores folder names written as "name/".
+exclude:
+  - content
+  - scripts
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor

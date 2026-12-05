@@ -1,0 +1,36 @@
+{%- comment -%}
+  "Keep reading": the posts listed in this post's `related:` front matter (slugs),
+  in that order. A slug whose post isn't published yet is skipped, so it's fine
+  to list a planned post; it appears once it goes live. With no `related:` (or
+  none live), it falls back to the three newest other posts.
+{%- endcomment -%}
+{%- assign live_posts = site.blog | where_exp: "p", "p.date <= site.time" | sort: "date" | reverse -%}
+{%- assign picks = "" | split: "" -%}
+{%- if page.related and page.related.size > 0 -%}
+  {%- for related_slug in page.related -%}
+    {%- assign match = live_posts | where: "slug", related_slug | first -%}
+    {%- if match and match.url != page.url -%}
+      {%- assign picks = picks | push: match -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endif -%}
+{%- if picks.size == 0 -%}
+  {%- for candidate in live_posts -%}
+    {%- if candidate.url != page.url and picks.size < 3 -%}
+      {%- assign picks = picks | push: candidate -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endif -%}
+{%- if picks.size > 0 -%}
+<section class="sec" aria-labelledby="related-title" style="padding-top:0">
+  <div class="sec-head">
+    <span class="tag"><span class="mi" aria-hidden="true">menu_book</span>Related posts</span>
+    <h2 id="related-title">Keep reading</h2>
+  </div>
+  <div class="post-grid">
+    {%- for related_post in picks %}
+    {% include post-card.html post=related_post heading="h3" %}
+    {%- endfor %}
+  </div>
+</section>
+{%- endif -%}

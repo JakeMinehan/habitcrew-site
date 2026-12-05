@@ -1,3 +1,6 @@
+---
+# Jekyll adds a Blog section below once the first post is live.
+---
 # HabitCrew
 
 > HabitCrew is a habit tracker for iPhone and Android built for doing habits with friends. Up to 5 people can share a habit, see each other's progress, chat in a group chat for each habit, and nudge teammates who haven't completed it yet. It also supports solo habits and daily, weekly and monthly goals.
@@ -25,6 +28,16 @@ Key facts:
 - [Support](https://habitcrew.co/support/): help, account deletion, and contact details
 - [Privacy Policy](https://habitcrew.co/privacy/)
 - [Terms of Service](https://habitcrew.co/terms/)
+{%- assign posts = site.blog | where_exp: "p", "p.date <= site.time" | sort: "date" | reverse -%}
+{%- if posts.size > 0 %}
+
+## Blog
+
+- [Blog](https://habitcrew.co/blog/): comparisons of habit tracker apps and guides to building habits with friends. HabitCrew is our app, and posts say so.
+{%- for post in posts %}
+- [{{ post.title }}](https://habitcrew.co{{ post.url }}): {{ post.description }}
+{%- endfor %}
+{%- endif %}
 
 ## Contact
 

@@ -1,3 +1,8 @@
+---
+# Jekyll rebuilds this on every deploy: blog posts (and the blog index, once
+# there's a post) are added automatically, with their "updated" date as lastmod.
+# Add any new hand-written page to the list below.
+---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
@@ -18,4 +23,22 @@
   <url>
     <loc>https://habitcrew.co/terms/</loc>
   </url>
+{%- assign posts = site.blog | where_exp: "p", "p.date <= site.time" | sort: "date" | reverse -%}
+{%- if posts.size > 0 -%}
+  {%- assign latest = "" -%}
+  {%- for post in posts -%}
+    {%- assign post_lastmod = post.updated | default: post.date | date: "%Y-%m-%d" -%}
+    {%- if post_lastmod > latest -%}{%- assign latest = post_lastmod -%}{%- endif -%}
+  {%- endfor %}
+  <url>
+    <loc>https://habitcrew.co/blog/</loc>
+    <lastmod>{{ latest }}</lastmod>
+  </url>
+  {%- for post in posts %}
+  <url>
+    <loc>{{ post.url | prepend: "https://habitcrew.co" | xml_escape }}</loc>
+    <lastmod>{{ post.updated | default: post.date | date: "%Y-%m-%d" }}</lastmod>
+  </url>
+  {%- endfor -%}
+{%- endif %}
 </urlset>

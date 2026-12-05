@@ -1,0 +1,19 @@
+{%- comment -%}
+  Download block: a compact version of the homepage's closing band, with the
+  same App Store and Google Play buttons. Every post gets one at the end
+  automatically. To add one mid-post, put this on its own line, with a blank
+  line above and below:
+
+    include app-cta.html            (wrapped in Liquid tag braces)
+
+  Optional: heading="..." and text="..." to change the wording. Keep it true
+  to content/HABITCREW_FACTS.md.
+{%- endcomment -%}
+<div class="app-cta">
+  <span class="logo"><img src="/assets/app-icon.png" alt="" width="40" height="40"><span class="wordmark">habitcrew<i>.</i></span></span>
+  <p class="app-cta-title">{% if include.heading %}{{ include.heading }}{% else %}Start your crew <span class="hl-dark">today</span>{% endif %}</p>
+  <p class="app-cta-text">{{ include.text | default: "Download HabitCrew, create a habit, and invite up to 4 friends to build it with you." }}</p>
+  <div class="cta-row">
+    {% include store-buttons.html size="lg" %}
+  </div>
+</div>
