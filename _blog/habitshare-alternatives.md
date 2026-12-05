@@ -67,9 +67,9 @@ list_items:
     url: https://apps.apple.com/au/app/stickk-goals-accountability/id776128765
 ---
 
-HabitShare has been around for years, and it's easy to see why people like it. It's free, it's simple, and you choose exactly which friends can see each habit. If you're looking at HabitShare alternatives anyway, maybe your friends already use a different app, or you want a different style: shared group habits, a game, or real stakes.
+HabitShare has been around for years, and it's easy to see why people like it. It's free, it's simple, and you choose exactly which friends can see each habit. But the iPhone app hasn't been updated in a while: the App Store shows its latest update as January 2023. Going by the screenshots on its App Store listing, the design is starting to look dated too. If that's why you're looking at HabitShare alternatives, or your friends already use a different app, or you just want a different style (shared group habits, a game, or real stakes), this post is for you.
 
-This post covers four apps you can use to track habits with friends, what each does well, where each falls short, and who each one suits. HabitCrew is our app, so it's on the list and comes first. Take our view of it with that in mind: we've given it the same treatment as the others, limits included.
+Below are four apps you can use to track habits with friends, what each does well, where each falls short, and who each one suits. HabitCrew is our app, so it's on the list and comes first. Take our view of it with that in mind: we've given it the same treatment as the others, limits included.
 
 > **Quick answer:** For doing the same habit with a small group of friends, try HabitCrew (our app) or HabitRix. If you want your habits to feel like a game, try Habitica. If you want money on the line and a referee checking on you, try stickK. And if HabitShare already works for you, there's no need to switch.
 
@@ -114,7 +114,7 @@ Habitica turns your habits and to-dos into a retro role-playing game. You create
 
 **What it does well.** If you like games, Habitica gives you a reason to come back every day. It covers repeating daily, weekly and monthly tasks, flexible habits and one-off to-dos in one place, with streak counters, reminders and widgets. The web version means you can use it on a computer as well as your phone.
 
-**Limits.** The game layer is a lot if you just want a simple tracker. Shared damage on quests cuts both ways: when one friend slips, everyone feels it. On Google Play, the listing notes that the app contains ads and in-app purchases. The App Store age rating is 13+.
+**Limits.** The game layer is a lot if you just want a simple tracker. Shared damage on quests cuts both ways: when one friend slips, everyone feels it. On Google Play, the listing notes that the app contains ads and in-app purchases.
 
 **Price.** Free to use, with optional subscriptions. The listing says prices may vary by location, so check the App Store or Google Play for current pricing where you are.
 
@@ -152,7 +152,7 @@ stickK works differently from the others. Rather than tracking a list of habits 
 
 If HabitShare does what you need, there's no reason to switch. It's free, neither store lists any in-app purchases, and choosing which friends see which habit is genuinely useful when some habits are for your training mates and others are just for you. It also has reminders, streaks, charts, daily and weekly goals, flexible schedules, messaging with GIFs and daily comments.
 
-The one thing to keep in mind on iPhone is the update history. The App Store shows the latest iPhone update as January 2023, while the Android app was updated in November 2026. That's not a reason to leave on its own, but it's worth knowing if you're choosing an app to use for years.
+If you're on Android, it's a different story on updates: the Android app was updated in November 2026, even though the iPhone app hasn't been since January 2023.
 
 ## How to choose a HabitShare alternative
 

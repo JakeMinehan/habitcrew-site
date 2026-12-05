@@ -17,7 +17,7 @@ People looking for a way to stick to habits with other people: mates training to
 
 ## Honesty rules
 
-1. **Disclose that HabitCrew is our app.** The layout adds a note at the top of every post. Also say it in your own words the first time HabitCrew comes up in a comparison or list, for example "HabitCrew is our app, so take our view of it with that in mind."
+1. **Disclose that HabitCrew is our app.** The layout adds a note near the end of every post, above the sources. Because that note isn't at the top, the post itself must say it in your own words near the start, the first time HabitCrew comes up in a comparison or list, for example "HabitCrew is our app, so take our view of it with that in mind."
 2. **Be fair and accurate about competitors.** For every app you cover, include at least one real thing it does well, and say plainly who it suits better than HabitCrew. If another app is the better pick for some readers, say so.
 3. **Never invent anything.** No made-up features, prices, ratings, review counts, download numbers, user numbers, release dates or company details. If you can't verify it, leave it out.
 4. **Check every competitor fact at write time** on the competitor's own App Store page, Google Play page or official website. Memory, older blog posts, review sites and AI summaries are not sources. Record each fact in COMPETITORS.md with the source URL and the date you checked it, and list every source page in the post's `sources` front matter.
