@@ -92,9 +92,11 @@ Everything about the other apps comes from their App Store and Google Play listi
 | HabitRix | iPhone, iPad, Apple Watch, Android | Yes: 3 habits, 1 group | Private groups with team streaks and a leaderboard | Apple Watch users and groups who like a leaderboard |
 | stickK | iPhone, Android | Yes, with optional money stakes | A referee who checks your progress reports | One goal you want real consequences for |
 
+{% include disclosure.html %}
+
 ## HabitCrew
 
-[HabitCrew](/) is a habit tracker for iPhone and Android built for doing habits with friends. Again, it's our app, so weigh what follows accordingly.
+[HabitCrew](/) is a habit tracker for iPhone and Android built for doing habits with friends.
 
 **Social features.** You find friends by username and invite them when you create a group habit. Group Progress shows each member's progress for the day, week or month as a ring around their profile picture, plus a graph comparing everyone over the past 12 weeks (or the past 12 days for daily habits). Every group habit has its own chat. If a friend hasn't done the habit yet, you can send them a nudge, once a day per person for each group habit.
 

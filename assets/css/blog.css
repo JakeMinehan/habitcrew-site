@@ -287,7 +287,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .prose tbody tr:last-child td { border-bottom: 0; }
 .prose tbody td:first-child { color: #FFFFFF; font-weight: 600; }
 
-/* "HabitCrew is our app" note near the end of each post, above the sources */
+/* "HabitCrew is our app" note: above the HabitCrew section, or above the sources */
 .prose .note {
   display: flex;
   gap: 12px;
@@ -299,7 +299,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   color: var(--muted);
   font-size: 15px;
   line-height: 1.6;
-  margin: 2.5em 0 0;
+  margin: 2.2em 0;
 }
 .note .mi { font-size: 20px; color: var(--green); margin-top: 2px; }
 .note strong { color: var(--text); }
