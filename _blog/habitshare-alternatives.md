@@ -104,7 +104,7 @@ Everything about the other apps comes from their App Store and Google Play listi
 
 **Limits.** There's no Apple Watch app and no web app yet, and widgets are only on the paid plan. You can't add strangers to a group and there's no activity feed, so it's not the app for finding new accountability partners. It isn't built to feel like a game, and it isn't designed for tracking medical amounts. You need an account.
 
-**Price.** Free to download. The free plan includes 5 habits, groups of up to 5 people (counting you), group chats and progress comparison. Pro comes as a monthly or yearly plan. It raises the limit to 50 habits, lets you create groups of up to 10, and adds notes on completions, advanced statistics and widgets. There's no free trial.
+**Price.** Free to download. The free plan includes 5 habits, groups of up to 5 people (counting you), group chats and progress comparison. Pro raises the limit to 50 habits, lets you create groups of up to 10, and adds notes on completions, advanced statistics and widgets. In Australia it works out to about A$0.58 a week on the yearly plan (A$30 a year) or about A$0.92 a week on the monthly plan (A$4 a month). There's no free trial.
 
 **Best for:** friends, couples and small groups who want to do the same habit together and see each other's progress.
 

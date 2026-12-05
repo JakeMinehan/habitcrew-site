@@ -18,7 +18,9 @@ Last reviewed: 2026-12-05
 
 - **Price to download:** Free
 - **Free tier, and what it includes:** 5 habits, groups of up to 5 people, group chats, progress comparison
-- **Paid plan(s), prices by region, and what they add:** Monthly and yearly plans, expands the habit limit to 50 habits, groups can be created up to 10 members, notes on habit completions, advanced statistics, widgets, all for only $4 a month.
+- **Paid plan(s), prices by region, and what they add:** HabitCrew Pro, on a monthly or yearly plan. Expands the habit limit to 50 habits, groups can be created up to 10 members, notes on habit completions, advanced statistics, widgets.
+- **Pro prices in Australia (A$):** A$4 a month, or A$30 a year (confirmed by the owner, 5 December 2026). Other regions: not listed here, so don't quote them.
+- **How to quote Pro prices in posts:** break them down to a weekly price, and show the billed amount beside it: about A$0.92 a week on the monthly plan (A$4 a month), or about A$0.58 a week on the yearly plan (A$30 a year). Say the prices are for Australia.
 - **Free trial:** None
 - **Limits on the free tier** (number of habits, groups, members, history): 5 habits, and max
 
