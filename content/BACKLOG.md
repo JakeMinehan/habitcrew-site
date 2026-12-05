@@ -16,7 +16,7 @@ Planned posts, in priority order. The drafting agent takes the **first row whose
 
 | # | Title (working) | Slug | Target keyword | Post type | Status | Notes |
 |---|---|---|---|---|---|---|
-| 1 | HabitShare alternatives | habitshare-alternatives | habitshare alternatives | alternatives | planned | |
+| 1 | HabitShare alternatives | habitshare-alternatives | habitshare alternatives | alternatives | drafted | |
 | 2 | Habitica vs HabitCrew | habitica-vs-habitcrew | habitica vs habitcrew | comparison | planned | |
 | 3 | Best habit tracker apps to use with friends (2026) | best-habit-tracker-apps-with-friends | best habit tracker apps with friends | alternatives | planned | "Best X" list: fill in `list_items` |
 | 4 | Best habit tracker for couples | best-habit-tracker-for-couples | best habit tracker for couples | alternatives | planned | "Best X" list: fill in `list_items` |
