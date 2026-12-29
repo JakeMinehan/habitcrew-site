@@ -198,7 +198,7 @@
 
   <div class="doc-header">
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated November 4, 2026</p>
+    <p class="updated">Last updated December 29, 2026</p>
   </div>
 
   <div class="lede">
@@ -275,13 +275,15 @@
       <li>email addresses</li>
       <li>usernames</li>
       <li>names</li>
+      <li>profile pictures</li>
       <li>passwords</li>
       <li>habit data (habit names, settings, and completion records)</li>
+      <li>notes on habit completions</li>
       <li>friend connections and group memberships</li>
       <li>group chat messages, including message content, sender, timestamp, and the group the message belongs to</li>
     </ul>
     <p id="sensitiveinfo"><strong>Sensitive information.</strong> If you choose to link a habit to Apple Health or Health Connect, we process the health and fitness data you linked, as described in <a href="#healthdata">Health and Fitness Data From Apple Health and Health Connect</a> below. Apart from that, we do not ask for or intentionally collect sensitive information. However, content you choose to share — such as messages you send in a group chat, or the names you give your habits — may contain sensitive information, for example information about your health. Any such content is visible only to the people who can see that message or habit (see <a href="#otherusers">Other Users</a>), and is processed only to provide the Services. Please think carefully before sharing sensitive details.</p>
-    <p><strong>Payment data.</strong> We may collect data necessary to process your payment if you choose to make purchases, such as your payment instrument number, and the security code associated with your payment instrument. All payment data is handled and stored by <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat</a> and <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple</a>. You may find their privacy notices at the linked pages.</p>
+    <p><strong>Payment data.</strong> We may collect data necessary to process your payment if you choose to make purchases, such as your payment instrument number, and the security code associated with your payment instrument. All payment data is handled and stored by <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat</a>, <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple</a>, and, for purchases on Android, <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Play</a>. You may find their privacy notices at the linked pages.</p>
     <p><strong>Application data.</strong> If you use our application(s), we also may collect the following information if you choose to provide us with access or permission:</p>
     <ul class="plain">
       <li><em>Mobile device data.</em> We automatically collect device information (such as your mobile device ID, model, and manufacturer), operating system, version information and system configuration information, device and application identification numbers, browser type and version, hardware model, internet service provider and/or mobile carrier, and IP address (or proxy server). We may also collect information about the phone network associated with your mobile device, your device's operating system or platform, the type of device you use, your device's unique device ID, and information about the features of our application(s) you accessed.</li>
@@ -413,7 +415,7 @@
     <p>The third parties we may share personal information with are as follows:</p>
     <ul class="plain">
       <li><strong>Cloud computing services</strong> — Supabase</li>
-      <li><strong>Invoice and billing</strong> — RevenueCat and Apple Pay</li>
+      <li><strong>Invoice and billing</strong> — RevenueCat, Apple Pay, and Google Play (for Android purchases)</li>
       <li><strong>User account registration and authentication</strong> — Supabase Authentication</li>
       <li><strong>Web and mobile analytics</strong> — PostHog. Group chat message content is never shared with our analytics provider, and neither are Health values from Apple Health or Health Connect. When you link a habit to Health data, PostHog receives only which data type you linked (for example, "steps") and the screen you linked it on, and our error reports can name the data type involved.</li>
       <li><strong>Advertising attribution</strong> — Meta, which receives app install and open events from the Meta SDK in our mobile app so we can measure whether installs came from our ads. Meta uses this information under its own terms and <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">Privacy Policy</a>. Learn more in <a href="#adattribution">Advertising Attribution</a>.</li>
@@ -422,8 +424,9 @@
     <p>We also may need to share your personal information in the following situations:</p>
     <ul class="plain">
       <li><strong>Business transfers.</strong> We may share or transfer your information in connection with, or during negotiations of, any merger, sale of company assets, financing, or acquisition of all or a portion of our business to another company.</li>
-      <li id="otherusers"><strong>Other users.</strong> Your username, your profile, and your habit activity for shared group habits are visible to your friends and to the members of any groups you belong to. Values filled in from Apple Health or Health Connect count as habit activity: on a group habit, the other members of the group and your friends can see them, and on a personal habit, your friends can see them only if you have turned off "Private Habit" (see <a href="#healthdata">Health and Fitness Data From Apple Health and Health Connect</a>). Group chat messages are visible only to the current members of that group — a group can have up to 5 members on the free plan, or up to 10 if the group's owner has HabitCrew Pro, and groups cannot be discovered or joined without an invitation from a friend. We cannot control what other members do with messages they can see, for example taking screenshots of them.</li>
+      <li id="otherusers"><strong>Other users.</strong> Your username, your profile, and your habit activity for shared group habits are visible to your friends and to the members of any groups you belong to. Your username and profile picture can also be seen by any signed-in user, for example in user search. Profile pictures are stored at public web links, so anyone with the link can open them. Values filled in from Apple Health or Health Connect count as habit activity: on a group habit, the other members of the group and your friends can see them, and on a personal habit, your friends can see them only if you have turned off "Private Habit" (see <a href="#healthdata">Health and Fitness Data From Apple Health and Health Connect</a>). Group chat messages are visible only to the current members of that group — a group can have up to 5 members on the free plan, or up to 10 if the group's owner has HabitCrew Pro, and groups cannot be discovered or joined without an invitation from a friend. We cannot control what other members do with messages they can see, for example taking screenshots of them.</li>
     </ul>
+    <p>We do not sell your habits, completions, notes, group chat messages or profile picture, and we do not use them for advertising.</p>
   </section>
 
   <!-- 5 -->
@@ -459,7 +462,7 @@
     <div class="in-short"><strong>In short:</strong> We do not knowingly collect data from, or allow accounts for, children under 13 years of age.</div>
     <p>We do not knowingly collect personal information from, or allow accounts for, children under 13 years of age (or the equivalent age as specified by law in your jurisdiction), nor do we knowingly sell such personal information. If you are under the age of majority (or the age of digital consent) in your country, you confirm that your parent or guardian has agreed to your use of the Services.</p>
     <p>If we learn that we have collected personal information from a child under 13, we will deactivate the account and take reasonable measures to promptly delete that data from our records.</p>
-    <p>Groups are private and friend-invite only, and there is no public discovery of users or groups.</p>
+    <p>Groups are private and friend-invite only, and groups cannot be publicly discovered.</p>
     <p>If you become aware of any data we may have collected from children under 13, please contact us at <a href="mailto:support@habitcrew.co">support@habitcrew.co</a>.</p>
   </section>
 
@@ -543,7 +546,7 @@
     <h3>How we use and share personal information</h3>
     <p>Learn more about how we use your personal information in <a href="#infouse">How Do We Process Your Information?</a></p>
     <p><strong>Will your information be shared with anyone else?</strong> We may disclose your personal information with our service providers pursuant to a written contract between us and each service provider. Learn more in <a href="#whoshare">When And With Whom Do We Share Your Personal Information?</a></p>
-    <p>We may use your personal information for our own business purposes, such as undertaking internal research for technological development and demonstration. This is not considered "selling" of your personal information.</p>
+    <p>We may use your personal information for our own business purposes, such as undertaking internal research for technological development. This is not considered "selling" of your personal information.</p>
     <p>We have not sold any personal information in the preceding twelve (12) months. We do share limited app install information with Meta for advertising attribution: identifiers (such as your IP address and a random identifier the Meta SDK creates for our app) and app install and open events. For people in US states with applicable privacy laws, we use Meta's Limited Data Use setting, under which Meta limits its use of this information and acts as our service provider. Learn more in <a href="#adattribution">Advertising Attribution</a>.</p>
     <p>We have disclosed the following categories of personal information to third parties for a business or commercial purpose in the preceding twelve (12) months:</p>
     <ul class="plain">
