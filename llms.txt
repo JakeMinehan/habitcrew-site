@@ -3,13 +3,13 @@
 ---
 # HabitCrew
 
-> HabitCrew is a habit tracker for iPhone and Android built for doing habits with friends. Up to 5 people can share a habit, see each other's progress, chat in a group chat for each habit, and nudge teammates who haven't completed it yet. It also supports solo habits and daily, weekly and monthly goals.
+> HabitCrew is a habit tracker for iPhone and Android built for doing habits with friends. Friends can share a habit, see each other's progress, chat in a group chat for each habit, and nudge teammates who haven't completed it yet. Groups can have up to 5 members for free, or up to 10 if the group's owner has HabitCrew Pro. It also supports solo habits and daily, weekly and monthly goals.
 
 HabitCrew suits people who find it easier to stick with a habit when someone else is counting on them, such as friends training together, couples, housemates, families or small teams.
 
 Key facts:
 - Platforms: iPhone (App Store) and Android (Google Play)
-- Group habits: up to 5 members per habit, including the creator
+- Group habits: up to 5 members per habit for free, including the owner, or up to 10 if the owner has HabitCrew Pro (the other members can join on the free plan)
 - Group Progress: each member's progress for the current day, week or month shown as a ring around their profile picture, plus a graph comparing every member over the past 12 weeks (12 days for daily habits)
 - Group chat: every group habit has its own chat
 - Nudges: send a teammate a reminder notification to complete the habit (friends only, once a day per person per group habit)
